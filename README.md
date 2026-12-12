@@ -101,6 +101,11 @@ Normal tests do not require R. See
 [`tests/mgcv_reference/README.md`](tests/mgcv_reference/README.md) for manual
 oracle regeneration.
 
+## Funding
+
+Funded by the Deutsche Forschungsgemeinschaft (DFG, German Research
+Foundation) – Project number 443179956.
+
 ## Provenance and license
 
 The numerical constructors include Python/JAX adaptations of algorithms from
