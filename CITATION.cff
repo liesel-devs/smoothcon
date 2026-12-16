@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: >-
+  If you use smoothcon in your research, please cite the software and
+  acknowledge the underlying work in mgcv.
+type: software
+title: smoothcon
+authors:
+  - family-names: Brachem
+    given-names: Johannes
+repository-code: https://github.com/liesel-devs/smoothcon
+license: GPL-3.0-or-later
+references:
+  - type: software
+    title: mgcv
+    authors:
+      - family-names: Wood
+        given-names: Simon N.
+    version: "1.9-4"
+    doi: 10.32614/CRAN.package.mgcv
+    url: https://cran.r-project.org/package=mgcv
+  - type: book
+    title: "Generalized Additive Models: An Introduction with R"
+    authors:
+      - family-names: Wood
+        given-names: Simon N.
+    year: 2017
+    edition: "2"
+    publisher:
+      name: Chapman and Hall/CRC
+    doi: 10.1201/9781315370279
+  - type: article
+    title: Thin plate regression splines
+    authors:
+      - family-names: Wood
+        given-names: Simon N.
+    year: 2003
+    journal: "Journal of the Royal Statistical Society Series B: Statistical Methodology"
+    volume: 65
+    issue: 1
+    start: 95
+    end: 114
+    doi: 10.1111/1467-9868.00374
