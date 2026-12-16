@@ -1,0 +1,24 @@
+{
+  "title": "smoothcon",
+  "upload_type": "software",
+  "description": "<p>smoothcon constructs basis and penalty matrices for smooth terms in JAX. Liesel-GAM uses these matrices to build generalized additive models.</p><p>Funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) – Project number 443179956.</p>",
+  "creators": [
+    {
+      "name": "Brachem, Johannes"
+    }
+  ],
+  "license": "gpl-3.0-or-later",
+  "keywords": [
+    "generalized additive models",
+    "splines",
+    "JAX"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.48550/arXiv.2209.10975",
+      "scheme": "doi",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
